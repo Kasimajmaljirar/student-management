@@ -1,0 +1,165 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* body{
+    background-color: #f6f5f7;
+} */
+
+.nav-links a{
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 6px 5px;
+    transition: 0.4s ;
+    
+}
+.logo > h1{
+    color: #ff4b2b;
+}
+.nav-links a:hover{
+    color: #ff4b2b;
+}
+.nav-links .active{
+    color:#ff4b2b;
+    font-size: 20px;
+    padding: 6px 20px;
+    border-radius: 20px;
+}
+.nav-links .active:hover{
+    background-color: transparent;
+    color: #ff4b2b;
+}
+.nav-links{
+    display: flex;
+    gap: 90px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+}
+li{
+    display: inline-block;
+}
+.container-fluid {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+
+.form-wrapper{
+    background-color: #fff;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+}
+img{
+    object-fit: fill;
+}
+.signup, .login{
+    padding: 20px;
+}
+input{
+    background-color: #eee;
+    padding: 8px 15px;
+    margin: 8px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+.sigup-btn > button{
+    color: #fff;
+    background-color: #ff4b2b;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 12px 20px;
+    margin: 20px;
+    border-radius: 20px;
+    border: 1px solid #ff4b2b;
+    outline: none;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 20%;
+}
+.sigup-btn{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    margin-top: 29px;
+}
+.login{
+    width: 100%;
+}
+
+.addBtn> a{
+    padding: 10px;
+    text-decoration: none;
+    background-color: #ff4b2b;
+    border-radius: 7px;
+    color: black;
+}
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    width: 300px;
+}
+#submit-btn{
+    background-color: #ff4b2b;
+    padding:5px 10px;
+    border: none;
+    border-radius: 5px;
+}
+#cancel-popup{
+    background-color: #ff4b2b;
+    padding:5px 10px;
+    border: none;
+    border-radius: 5px;
+}
+.student-form-btn{
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+.edit-btn{
+    background-color: #ff4b2b;
+    padding: 2px 10px;
+    border: none;
+    border-radius: 5px;
+}
+.delete-btn{
+    background-color: #ff4b2b;
+    padding: 2px 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.attendence-description{
+    background-color: rgba(128, 128, 128, 0.114);
+    padding: 29px;
+    border-radius: 10px;
+}
+.attendence-display{
+    padding-bottom: 50px;
+}
+.sms-present{
+    text-align: center;
+}
